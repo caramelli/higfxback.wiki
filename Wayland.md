@@ -1,0 +1,263 @@
+Welcome to the [**HiGFXback**](Home) for the _Wayland_ graphics backend!
+
+<a name="contents">
+
+# Contents
+
+* [Getting started](#getting-started)
+  * [weston-terminal](#weston-terminal)
+  * [weston-clients](#weston-clients)
+* [OpenGL rendering](#opengl-rendering)
+* [Abstraction layer libraries](#abstraction-layer-libraries)
+  * [GLUT](#glut)
+    * [GLUT Basics](#glut-basics)
+    * [Some GLUT Applications](#some-glut-applications)
+  * [SDL](#sdl)
+    * [SDL Basics](#sdl-basics)
+    * [Some SDL Applications](#some-sdl-applications)
+* [User interface toolkits](#user-interface-toolkits)
+  * [GTK+](#gtk)
+    * [GTK+ Basics](#gtk-basics)
+    * [WebKitGTK+](#webkitgtk)
+    * [Some GTK+ Applications](#some-gtk-applications)
+  * [Qt](#qt)
+    * [Qt Basics](#qt-basics)
+    * [QtWebKit](#qtwebkit)
+    * [Some Qt Applications](#some-qt-applications)
+
+<a name="getting-started">
+
+# Getting started
+
+Components running on _Wayland_ graphics backend are based on _**libwayland-client.so** library_ for the communication with _**weston**_, the _Wayland_ compositor.
+
+If the current graphics backend used on **HiGFXback** is not _Wayland_, switch on it with `startwl` **HiGFXback** command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**weston**_ for the display:
+  * _Linux Framebuffer_ interface (`/dev/fb0`) with _**weston fbdev-backend.so** plugin_
+  * _KMS/DRM_ interface with (`/dev/dri/card0`) _**weston drm-backend.so** plugin_
+
+But depending on the platform, it's possible to use specific graphics driver interfaces based on the _**weston** backend module_ architecture.
+
+<p align="center"><img src="wl.png"></p>
+
+Keyboard and mouse are managed by _**weston**_ with _**libinput.so** library_ which provides a generic input abstraction layer of the _event device_ input driver interface (`/dev/input/event0` and `/dev/input/event1`) available on **HiGFXback**.
+
+<a name="weston-terminal">
+
+### weston-terminal
+
+When starting on _Wayland_ graphics backend, _**weston-terminal**_ terminal emulator is displayed.
+System informations about _Wayland_ settings can be get with _**weston-info**_.
+
+![](weston-terminal.png)
+
+[Back to Top](#contents)
+
+<a name="weston-clients">
+
+### weston-clients
+
+Programs running on _Wayland_ graphics backend are available as examples, tests or benchmarks.
+
+![](weston-clients.png)
+
+[Back to Top](#contents)
+
+<a name="opengl-rendering">
+
+# OpenGL rendering
+
+For display rendering with _Wayland_ graphics backend, _OpenGL_ implementation in _**libGL.so** library_, but also _OpenGL ES 1.1 CM_ implementation in _**libGLESv1_CM.so** library_ and _OpenGL ES 2.0_ implementation in _**libGLESv2.so** library_, rely on _EGL for Wayland_ interface.
+
+On **HiGFXback**, _EGL for Wayland_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+  * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
+  * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
+
+But depending on the platform, specific implementation can be used.
+
+<p align="center"><img src="wl-egl.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](egl-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="abstraction-layer-libraries">
+
+# Abstraction layer libraries
+
+<a name="glut">
+
+### GLUT
+
+<a name="glut-basics">
+
+#### GLUT Basics
+
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Wayland_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+  * _FreeGLUT_ with _**libglut.so `->` libfreeglut.so** library_
+  * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
+
+<p align="center"><img src="wl-glut.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](glut-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="some-glut-applications">
+
+#### Some GLUT Applications
+
+| | |
+--|--
+![](billardgl.png) | _**billard-gl**_ emulation game
+
+| | |
+--|--
+![](trend.png) | _**trend**_ graph tool
+
+[Back to Top](#contents)
+
+<a name="sdl">
+
+### SDL
+
+<a name="sdl-basics">
+
+#### SDL Basics
+
+On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Wayland_ graphics backend are provided by _**libSDL2.so** library_.
+
+<p align="center"><img src="wl-sdl.png"></p>
+
+_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](sdl-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="some-sdl-applications">
+
+#### Some SDL Applications
+
+| | |
+--|--
+![](ffplay.png) | _**ffplay**_ multimedia player
+
+![](ffplay-wayland.png)
+
+| | |
+--|--
+![](qemu.png) | _**qemu**_ machine emulator
+
+![](qemu-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="user-interface-toolkits">
+
+# User interface toolkits
+
+<a name="gtk">
+
+### GTK+
+
+Graphical user interfaces can rely on _GTK+_ (Gimp ToolKit) using the port for _Wayland_ graphics backend.
+Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine for _GTK+_.
+
+<a name="gtk-basics">
+
+#### GTK+ Basics
+
+On **HiGFXback**, _GTK+_ interfaces running on _Wayland_ graphics backend are provided by _**libgtk-3.0.so** library_.
+
+<p align="center"><img src="wl-gtk.png"></p>
+
+_**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](gtk-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="webkitgtk">
+
+#### WebKitGTK+
+
+On **HiGFXback**, _WebKitGTK+_ interfaces for _GTK+_ with _Wayland_ graphics backend are provided by _**libwebkitgtk-3.0.so** library_.
+
+<p align="center"><img src="wl-webkitgtk.png"></p>
+
+_**GtkLauncher**_ program is available as example.
+
+![](webkitgtk-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="some-gtk-applications">
+
+#### Some GTK+ Applications
+
+| | |
+--|--
+![](gimp.png) | _**gimp**_ image editor
+
+| | |
+--|--
+![](midori.png) | _**midori**_ web browser
+
+![](midori-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="qt">
+
+### Qt
+
+Graphical user interfaces can rely on _Qt_ (Q toolKit) using the port for _Wayland_ graphics backend.
+Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine for _Qt_.
+
+<a name="qt-basics">
+
+#### Qt Basics
+
+On **HiGFXback**, _Qt_ interfaces running on _Wayland_ graphics backend are provided by _**libQt5Gui.so** library_.
+
+<p align="center"><img src="wl-qt.png"></p>
+
+_**qtdemo**_, _**qt-examples**_, _**qtperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](qt-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="qtwebkit">
+
+#### QtWebKit
+
+On **HiGFXback**, _QtWebKit_ interfaces for _Qt_ with _Wayland_ graphics backend are provided by _**libQt5WebKit.so** library_.
+
+<p align="center"><img src="wl-qtwebkit.png"></p>
+
+_**QtTestBrowser**_ program is available as example.
+
+![](qtwebkit-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="some-qt-applications">
+
+#### Some Qt Applications
+
+| | |
+--|--
+![](natron.png) | _**natron**_ compositing tool
+
+| | |
+--|--
+![](qupzilla.png) | _**qupzilla**_ web browser
+
+![](qupzilla-wayland.png)
+
+[Back to Top](#contents)

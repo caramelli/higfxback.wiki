@@ -1,0 +1,324 @@
+Welcome to [**HiGFXback**](Home) for the _Linux Framebuffer_ (fbdev) graphics backend!
+
+<a name="contents">
+
+# Contents
+
+* [Getting started](#getting-started)
+  * [fbpad](#fbpad)
+  * [fbmark](#fbmark)
+  * [showkey, input-events or evtest](#showkey-input-events-or-evtest)
+  * [test-mouse, input-events or evtest](#test-mouse-input-events-or-evtest)
+* [OpenGL rendering](#opengl-rendering)
+  * [GLFBDev](#glfbdev)
+  * [EGL for Linux Framebuffer](#egl-for-linux-framebuffer)
+* [Abstraction layer libraries](#abstraction-layer-libraries)
+  * [GLUT](#glut)
+    * [GLUT Basics](#glut-basics)
+    * [Some GLUT Applications](#some-glut-applications)
+  * [SDL](#sdl)
+    * [SDL Basics](#sdl-basics)
+    * [Some SDL Applications](#some-sdl-applications)
+* [User interface toolkits](#user-interface-toolkits)
+  * [GTK+](#gtk)
+    * [GTK+ Basics](#gtk-basics)
+    * [WebKitGTK+](#webkitgtk)
+    * [Some GTK+ Applications](#some-gtk-applications)
+  * [Qt](#qt)
+    * [Qt Basics](#qt-basics)
+    * [QtWebKit](#qtwebkit)
+    * [Some Qt Applications](#some-qt-applications)
+
+<a name="getting-started">
+
+# Getting started
+
+Components running on _Linux Framebuffer_ graphics backend just use the _Linux Framebuffer_ graphics driver interface (`/dev/fb0`). As they directly access the memory of the display device, there is no compositing windowing system.
+
+If the current graphics backend used on **HiGFXback** is not _Linux Framebuffer_, switch on it with `startfb` **HiGFXback** command.
+
+<p align="center"><img src="fb.png"></p>
+
+Components running on _Linux Framebuffer_ graphics backend directly handle keyboard and mouse input events with one of the following input driver interface available on **HiGFXback**:
+  * _console_ interface (`/dev/tty0`)
+  * _PS/2 mouse_ interface (`/dev/psaux`)
+  * _event device_ interface (`/dev/input/event0` and `/dev/input/event1`)
+
+But depending on the input peripheral, it's possible to use specific input driver interfaces if supported by the component running on the _Linux Framebuffer_ graphics backend.
+
+Note that input driver interfaces used for mouse input events are also accessible through the _**gpm**_ (General Purpose Mouse) mouse server.
+
+<a name="fbpad">
+
+### fbpad
+
+When starting on _Linux Framebuffer_ graphics backend, _**fbpad**_ terminal emulator is displayed.
+System informations about _Linux Framebuffer_ settings can be get with _**fbset**_.
+
+![](fbpad.png)
+
+[Back to Top](#contents)
+
+<a name="fbmark">
+
+### fbmark
+
+Programs running on _Linux Framebuffer_ graphics backend are available as examples, tests or benchmarks.
+
+![](fbmark.png)
+
+[Back to Top](#contents)
+
+<a name="showkey-input-events-or-evtest">
+
+### showkey, input-events or evtest
+
+Programs are available for testing keyboard input interfaces used by components running on _Linux Framebuffer_ graphics backend.
+
+![](showkey-input-events-or-evtest.png)
+
+[Back to Top](#contents)
+
+<a name="test-mouse-input-events-or-evtest">
+
+### test-mouse, input-events or evtest
+
+Programs are available for testing mouse input interfaces used by components running on _Linux Framebuffer_ graphics backend.
+
+![](test-mouse-input-events-or-evtest.png)
+
+[Back to Top](#contents)
+
+<a name="opengl-rendering">
+
+# OpenGL rendering
+
+For display rendering with _Linux Framebuffer_ graphics backend, _OpenGL_ implementation in _**libGL.so** library_, but also _OpenGL ES 1.1 CM_ implementation in _**libGLESv1_CM.so** library_ and _OpenGL ES 2.0_ implementation in _**libGLESv2.so** library_, rely on _GLFBDev_ or _EGL for Linux Framebuffer_ interfaces.
+
+<a name="glfbdev">
+
+### GLFBDev
+
+On **HiGFXback**, _GLFBDev_ interfaces (_OpenGL_ extension for _Linux Framebuffer_) are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+  * _Mesa_ with _**libGL.so `->` libMesaGL.so** library_
+  * _TinyGL_ with _**libGL.so `->` libTinyGL.so** library_
+
+But depending on the platform, specific implementation can be used.
+
+<p align="center"><img src="fb-glfbdev.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](glfbdev.png)
+
+[Back to Top](#contents)
+
+<a name="egl-for-linux-framebuffer">
+
+### EGL for Linux Framebuffer
+
+On **HiGFXback**, EGL for _for Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+  * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
+  * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
+
+But depending on the platform, specific implementation can be used.
+
+<p align="center"><img src="fb-egl.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](egl-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="abstraction-layer-libraries">
+
+# Abstraction layer libraries
+
+<a name="glut">
+
+### GLUT
+
+<a name="glut-basics">
+
+#### GLUT Basics
+
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+  * _MesaGLUT_ with _**libglut.so `->` libmesaglut.so** library_
+  * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
+
+<p align="center"><img src="fb-glut.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _GLUT_ implementations instead of _GLFBDev_ interfaces.
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](glut-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="some-glut-applications">
+
+#### Some GLUT Applications
+
+| | |
+--|--
+![](billardgl.png) | _**billard-gl**_ emulation game
+
+| | |
+--|--
+![](trend.png) | _**trend**_ graph tool
+
+[Back to Top](#contents)
+
+<a name="sdl">
+
+### SDL
+
+<a name="sdl-basics">
+
+#### SDL Basics
+
+On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libSDL.so** library_.
+
+<p align="center"><img src="fb-sdl.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _SDL_ instead of _GLFBDev_ interfaces.
+
+_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](sdl-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="some-sdl-applications">
+
+#### Some SDL Applications
+
+| | |
+--|--
+![](ffplay.png) | _**ffplay**_ multimedia player
+
+![](ffplay-linux-framebuffer.png)
+
+| | |
+--|--
+![](qemu.png) | _**qemu**_ machine emulator
+
+![](qemu-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="user-interface-toolkits">
+
+# User interface toolkits
+
+<a name="gtk">
+
+### GTK+
+
+Graphical user interfaces can rely on _GTK+_ (Gimp ToolKit) using the port for _Linux Framebuffer_ graphics backend.
+Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine for _GTK+_.
+
+<a name="gtk-basics">
+
+#### GTK+ Basics
+
+On **HiGFXback**, _GTK+_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libgtk-2.0.so** and **libgtkgl-2.0.so** libraries_.
+
+<p align="center"><img src="fb-gtk.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _GTK+_ instead of _GLFBDev_ interfaces.
+
+_**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_,  _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](gtk-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="webkitgtk">
+
+#### WebKitGTK+
+
+On **HiGFXback**, _WebKitGTK+_ interfaces for _GTK+_ with _Linux Framebuffer_ graphics backend are provided by _**libwebkitgtk-2.0.so** library_.
+
+<p align="center"><img src="fb-webkitgtk.png"></p>
+
+For _WebGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used instead of _GLFBDev_ interfaces.
+
+_**GtkLauncher**_ program is available as example.
+
+![](webkitgtk-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="some-gtk-applications">
+
+#### Some GTK+ Applications
+
+| | |
+--|--
+![](gimp.png) | _**gimp**_ image editor
+
+| | |
+--|--
+![](midori.png) | _**midori**_ web browser
+
+![](midori-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="qt">
+
+### Qt
+
+Graphical user interfaces can rely on _Qt_ (Q toolKit) using the port for _Linux Framebuffer_ graphics backend.
+Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine for _Qt_.
+
+<a name="qt-basics">
+
+#### Qt Basics
+
+On **HiGFXback**, _Qt_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libQtGui.so** and **libQtOpenGL.so** libraries_.
+
+<p align="center"><img src="fb-qt.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _Qt_ instead of _GLFBDev_ interfaces.
+
+_**qtdemo**_, _**qt-examples**_, _**qtperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](qt-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="qtwebkit">
+
+#### QtWebKit
+
+On **HiGFXback**, _QtWebKit_ interfaces for _Qt_ with _Linux Framebuffer_ graphics backend are provided by _**libQtWebKit.so** library_.
+
+<p align="center"><img src="fb-qtwebkit.png"></p>
+
+For _WebGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used instead of _GLFBDev_ interfaces.
+
+_**QtTestBrowser**_ program is available as example.
+
+![](qtwebkit-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="some-qt-applications">
+
+#### Some Qt Applications
+
+| | |
+--|--
+![](natron.png) | _**natron**_ compositing tool
+
+| | |
+--|--
+![](qupzilla.png) | _**qupzilla**_ web browser
+
+![](qupzilla-linux-framebuffer.png)
+
+[Back to Top](#contents)

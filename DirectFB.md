@@ -1,0 +1,337 @@
+Welcome to [**HiGFXback**](Home) for the _DirectFB_ graphics backend!
+
+<a name="contents">
+
+# Contents
+
+* [Getting started](#getting-started)
+  * [DFBTerm](#dfbterm)
+  * [DirectFB-examples](#directfb-examples)
+  * [DirectFB toolkits](#directfb-toolkits)
+* [OpenGL rendering](#opengl-rendering)
+  * [DirectFBGL](#directfbgl)
+  * [EGL for DirectFB](#egl-for-directfb)
+* [Abstraction layer libraries](#abstraction-layer-libraries)
+  * [GLUT](#glut)
+    * [GLUT Basics](#glut-basics)
+    * [Some GLUT Applications](#some-glut-applications)
+  * [SDL](#sdl)
+    * [SDL Basics](#sdl-basics)
+    * [Some SDL Applications](#some-sdl-applications)
+* [User interface toolkits](#user-interface-toolkits)
+  * [GTK+](#gtk)
+    * [GTK+ Basics](#gtk-basics)
+    * [WebKitGTK+](#webkitgtk)
+    * [Some GTK+ Applications](#some-gtk-applications)
+  * [Qt](#qt)
+    * [Qt Basics](#qt-basics)
+    * [QtWebKit](#qtwebkit)
+    * [Some Qt Applications](#some-qt-applications)
+
+<a name="getting-started">
+
+# Getting started
+
+Components running on _DirectFB_ graphics backend are based on _**libdirectfb.so** library_. Compositing windowing system is performed by the default _**libdirectfb.so** window manager module_ with _**libidirectfbwindows_default.so** plugin_. Cooperation between various process is achieved through the _**fusion.ko** kernel module_.
+
+If the current graphics backend used on **HiGFXback** is not _DirectFB_, switch on it with `startdfb` **HiGFXback** command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for the display:
+  * _Linux Framebuffer_ interface (`/dev/fb0`) handled with _**libdirectfb_fbdev.so** plugin_
+  * _KMS/DRM_ interface (`/dev/dri/card0`) handled with _**libdirectfb_drmkms.so** plugin_
+
+But depending on the platform, it's possible to use specific graphics driver interfaces based on the _**libdirectfb.so** system module_ architecture. If available on the platform, hardware accelerated graphic rendering can also be achieved based on the _**libdirectfb.so** gfxdriver module_ architecture.
+
+<p align="center"><img src="dfb.png"></p>
+
+When starting on _DirectFB_ graphics backend with `startdfb` **HiGFXback** command, select one of the following input driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for managing the keyboard:
+  * _console_ interface (`/dev/tty0`) handled with _**libdirectfb_keyboard.so** plugin_
+  * _event device_ interface (`/dev/input/event0`) handled with _**libdirectfb_linux_input.so** plugin_
+
+and for managing the mouse:
+
+  * _PS/2 mouse_ interface (`/dev/psaux`) handled with _**libdirectfb_ps2mouse.so** plugin_
+  * _event device_ interface (`/dev/input/event1`) handled with _**libdirectfb_linux_input.so** plugin_
+
+But depending on the input peripheral, it's possible to use specific input driver interfaces based on the _**libdirectfb.so** inputdriver module_ architecture.
+
+<a name="dfbterm">
+
+### DFBTerm
+
+When starting on _DirectFB_ graphics backend, _**DFBTerm**_ terminal emulator is displayed.
+System informations about DirectFB settings can be get with _**dfbinfo**_.
+
+![](dfbterm.png)
+
+[Back to Top](#contents)
+
+<a name="directfb-examples">
+
+### DirectFB-examples
+
+Programs running on _DirectFB_ graphics backend are available as examples, tests or benchmarks.
+
+![](directfb-examples.png)
+
+[Back to Top](#contents)
+
+<a name="directfb-toolkits">
+
+### DirectFB toolkits
+
+On **HiGFXback**, _LiTE_ interfaces are provided by _**libleck.so** library_ and _ilixi_ interfaces are provided by _**libilixi.so** library_.
+
+<p align="center"><img src="lite-ilixi.png"></p>
+
+_**LiTE-examples**_ programs are available as examples.
+
+![](lite-examples.png)
+
+_**ilixi-apps**_ programs are available as examples.
+
+![](ilixi-apps.png)
+
+[Back to Top](#contents)
+
+<a name="opengl-rendering">
+
+# OpenGL rendering
+
+For display rendering with _DirectFB_ graphics backend, _OpenGL_ implementation in _**libGL.so** library_, but also _OpenGL ES 1.1 CM_ implementation in _**libGLESv1_CM.so** library_ and _OpenGL ES 2.0_ implementation in _**libGLESv2.so** library_, rely on _DirectFBGL_ or _EGL for DirectFB_ interfaces.
+
+<a name="directfbgl">
+
+### DirectFBGL
+
+On **HiGFXback**, _DirectFBGL_ interfaces (_OpenGL_ extension for _DirectFB_) are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+  * _Mesa_ with _**libidirectfbgl_mesa.so** plugin_
+  * _TinyGL_ with _**libidirectfbgl_tinygl.so** plugin_
+
+But depending on the platform, specific implementation can be used.
+
+<p align="center"><img src="dfb-directfbgl.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](directfbgl.png)
+
+[Back to Top](#contents)
+
+<a name="egl-for-directfb">
+
+### EGL for DirectFB
+
+On **HiGFXback**, _EGL for DirectFB_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command):
+  * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
+  * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
+
+But depending on the platform, specific implementation can be used.
+
+<p align="center"><img src="dfb-egl.png"></p>
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](egl-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="abstraction-layer-libraries">
+
+# Abstraction layer libraries
+
+<a name="glut">
+
+### GLUT
+
+<a name="glut-basics">
+
+#### GLUT Basics
+
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _DirectFB_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+  * _MesaGLUT_ with _**libglut.so `->` libmesaglut.so** library_
+  * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
+
+<p align="center"><img src="dfb-glut.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used internally by _GLUT_ implementations instead of _DirectFBGL_ interfaces.
+
+_**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](glut-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="some-glut-applications">
+
+#### Some GLUT Applications
+
+| | |
+--|--
+![](billardgl.png) | _**billard-gl**_ emulation game
+
+| | |
+--|--
+![](trend.png) | _**trend**_ graph tool
+
+[Back to Top](#contents)
+
+<a name="sdl">
+
+### SDL
+
+<a name="sdl-basics">
+
+#### SDL Basics
+
+On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _DirectFB_ graphics backend are provided by:
+  * _**libSDL.so** library_ on _SDL 1_
+  * _**libSDL2.so** library_ on _SDL 2_
+
+<p align="center"><img src="dfb-sdl.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used internally by _SDL_ instead of _DirectFBGL_ interfaces.
+
+_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](sdl-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="some-sdl-applications">
+
+#### Some SDL Applications
+
+| | |
+--|--
+![](ffplay.png) | _**ffplay**_ multimedia player
+
+![](ffplay-directfb.png)
+
+| | |
+--|--
+![](qemu.png) | _**qemu**_ machine emulator
+
+![](qemu-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="user-interface-toolkits">
+
+# User interface toolkits
+
+<a name="gtk">
+
+### GTK+
+
+Graphical user interfaces can rely on _GTK+_ (Gimp ToolKit) using the port for _DirectFB_ graphics backend.
+Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine for _GTK+_.
+
+<a name="gtk-basics">
+
+#### GTK+ Basics
+
+On **HiGFXback**, _GTK+_ interfaces running on _DirectFB_ graphics backend are provided by:
+  * _**libgtk-2.0.so**, **libgtkgl-2.0.so** libraries_ on _GTK+ 2_
+  * _**libgtk-3.0.so**, **libgtkgl-3.0.so** libraries_ on _GTK+ 3_
+
+<p align="center"><img src="dfb-gtk.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used internally by _GTK+_ instead of _DirectFBGL_ interfaces.
+
+_**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](gtk-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="webkitgtk">
+
+#### WebKitGTK+
+
+On **HiGFXback**, _WebKitGTK+_ interfaces for _GTK+_ with _DirectFB_ graphics backend are provided by:
+  * _**libwebkitgtk-2.0.so** library_ on _GTK+ 2_
+  * _**libwebkitgtk-3.0.so** library_ on _GTK+ 3_
+
+<p align="center"><img src="dfb-webkitgtk.png"></p>
+
+For _WebGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used instead of _DirectFBGL_ interfaces.
+
+_**GtkLauncher**_ program is available as example.
+
+![](webkitgtk-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="some-gtk-applications">
+
+#### Some GTK+ Applications
+
+| | |
+--|--
+![](gimp.png) | _**gimp**_ image editor
+
+| | |
+--|--
+![](midori.png) | _**midori**_ web browser
+
+![](midori-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="qt">
+
+### Qt
+
+Graphical user interfaces can rely on _Qt_ (Q toolKit) using the port for _DirectFB_ graphics backend.
+Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine for _Qt_.
+
+<a name="qt-basics">
+
+#### Qt Basics
+
+On **HiGFXback**, _Qt_ interfaces running on _DirectFB_ graphics backend are provided by:
+  * _**libQtGui.so**, **libQtOpenGL.so** libraries_ on _Qt 4_
+  * _**libQt5Gui.so**, **libQt5OpenGL.so** libraries_ on _Qt 5_
+
+<p align="center"><img src="dfb-qt.png"></p>
+
+For _OpenGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used internally by _Qt_ instead of _DirectFBGL_ interfaces.
+
+_**qtdemo**_, _**qt-examples**_, _**qtperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](qt-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="qtwebkit">
+
+#### QtWebKit
+
+On **HiGFXback**, _QtWebKit_ interfaces for _Qt_ with _DirectFB_ graphics backend are provided by:
+  * _**libQtWebKit.so** library_ on _Qt 4_
+  * _**libQt5WebKit.so** library_ on _Qt 5_
+
+<p align="center"><img src="dfb-qtwebkit.png"></p>
+
+For _WebGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used instead of _DirectFBGL_ interfaces.
+
+_**QtTestBrowser**_ program is available as example.
+
+![](qtwebkit-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="some-qt-applications">
+
+#### Some Qt Applications
+
+| | |
+--|--
+![](natron.png) | _**natron**_ compositing tool
+
+| | |
+--|--
+![](qupzilla.png) | _**qupzilla**_ web browser
+
+![](qupzilla-directfb.png)
+
+[Back to Top](#contents)
