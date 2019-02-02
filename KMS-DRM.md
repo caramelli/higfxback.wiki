@@ -1,1 +1,1 @@
-Welcome to the [**HiGFXback**](Home.md) for the _KMS/DRM_ graphics backend!
+Welcome to the [**HiGFXback**](Home) for the _KMS/DRM_ graphics backend!
