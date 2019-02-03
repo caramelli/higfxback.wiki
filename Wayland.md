@@ -1,4 +1,4 @@
-Welcome to the [**HiGFXback**](Home) for the _Wayland_ graphics backend!
+Welcome to [**HiGFXback**](Home) for the _Wayland_ graphics backend!
 
 <a name="contents">
 
