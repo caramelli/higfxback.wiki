@@ -1,4 +1,4 @@
-Welcome to [**HiGFXback**](Home) for the _DirectFB_ graphics backend!
+Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
 
 <a name="contents">
 

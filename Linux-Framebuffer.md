@@ -1,4 +1,4 @@
-Welcome to [**HiGFXback**](Home) for the _Linux Framebuffer_ (fbdev) graphics backend!
+Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics backend!
 
 <a name="contents">
 
