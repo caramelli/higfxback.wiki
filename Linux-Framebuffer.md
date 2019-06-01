@@ -6,12 +6,17 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 
 * [Getting started](#getting-started)
   * [fbpad](#fbpad)
-  * [fbmark](#fbmark)
+  * [fb-test-app, fbmark](#fb-test-app-fbmark)
   * [showkey, input-events or evtest](#showkey-input-events-or-evtest)
   * [test-mouse, input-events or evtest](#test-mouse-input-events-or-evtest)
 * [OpenGL rendering](#opengl-rendering)
   * [GLFBDev](#glfbdev)
   * [EGL for Linux Framebuffer](#egl-for-linux-framebuffer)
+* [Tools](#tools)
+  * [Fbi, FIM](#fbi-fim)
+  * [NetSurf, Links](#netsurf-links)
+  * [FFmpeg, Fbff](#ffmpeg-fbff)
+  * [MPlayer](#mplayer)
 * [Abstraction layer libraries](#abstraction-layer-libraries)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -59,13 +64,13 @@ System informations about _Linux Framebuffer_ settings can be get with _**fbset*
 
 [Back to Top](#contents)
 
-<a name="fbmark">
+<a name="fb-test-app-fbmark">
 
-### fbmark
+### fb-test-app, fbmark
 
 Programs running on _Linux Framebuffer_ graphics backend are available as examples, tests or benchmarks.
 
-![](fbmark.png)
+![](fb-test-app-fbmark.png)
 
 [Back to Top](#contents)
 
@@ -128,6 +133,34 @@ But depending on the platform, specific implementation can be used.
 _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](egl-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+# Tools
+
+<a name="fbi-fim">
+
+### Fbi, FIM
+
+![](fbi-fim.png)
+
+<a name="netsurf-llinks">
+
+### NetSurf, Links
+
+![](netsurf-links-linux-framebuffer.png)
+
+<a name="ffmpeg-fbff">
+
+### FFmpeg, Fbff
+
+![](ffmpeg-fbff.png)
+
+<a name="mplayer">
+
+### MPlayer
+
+![](mplayer-linux-framebuffer.png)
 
 [Back to Top](#contents)
 
