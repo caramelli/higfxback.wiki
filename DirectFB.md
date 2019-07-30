@@ -11,6 +11,10 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
 * [OpenGL rendering](#opengl-rendering)
   * [DirectFBGL](#directfbgl)
   * [EGL for DirectFB](#egl-for-directfb)
+* [Drawing libraries](#drawing-libraries)
+* [Tools](#tools)
+  * [NetSurf, Links](#netsurf-links)
+  * [MPlayer](#mplayer)
 * [Abstraction layer libraries](#abstraction-layer-libraries)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -131,6 +135,38 @@ But depending on the platform, specific implementation can be used.
 _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](egl-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="drawing-libraries">
+
+# Drawing libraries
+
+On **HiGFXback**, _Cairo_ interfaces for _DirectFB_ graphics backend are provided by _**libcairo.so** library_.
+
+<p align="center"><img src="dfb-cairo-directfb.png"></p>
+
+_**cairo-demos**_ programs are available as examples, tests or benchmarks.
+
+![](cairo-demos-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="tools">
+
+# Tools
+
+<a name="netsurf-links">
+
+### NetSurf, Links
+
+![](netsurf-links-directfb.png)
+
+<a name="mplayer">
+
+### MPlayer
+
+![](mplayer-directfb.png)
 
 [Back to Top](#contents)
 

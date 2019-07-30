@@ -12,6 +12,7 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 * [OpenGL rendering](#opengl-rendering)
   * [GLFBDev](#glfbdev)
   * [EGL for Linux Framebuffer](#egl-for-linux-framebuffer)
+* [Drawing libraries](#drawing-libraries)
 * [Tools](#tools)
   * [Fbi, FIM](#fbi-fim)
   * [NetSurf, Links](#netsurf-links)
@@ -122,7 +123,7 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 ### EGL for Linux Framebuffer
 
-On **HiGFXback**, EGL for _for Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+On **HiGFXback**, EGL for _Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
   * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
   * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
 
@@ -136,6 +137,22 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 [Back to Top](#contents)
 
+<a name="drawing-libraries">
+
+# Drawing libraries
+
+On **HiGFXback**, _Cairo_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libcairo.so** library_.
+
+<p align="center"><img src="fb-cairo-fbdev.png"></p>
+
+_**cairo-demos**_ programs are available as examples, tests or benchmarks.
+
+![](cairo-demos-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="tools">
+
 # Tools
 
 <a name="fbi-fim">
@@ -144,7 +161,7 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 ![](fbi-fim.png)
 
-<a name="netsurf-llinks">
+<a name="netsurf-links">
 
 ### NetSurf, Links
 

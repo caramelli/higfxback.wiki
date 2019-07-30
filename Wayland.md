@@ -8,6 +8,9 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
   * [weston-terminal](#weston-terminal)
   * [weston-clients](#weston-clients)
 * [OpenGL rendering](#opengl-rendering)
+* [Tools](#tools)
+  * [weston-image](#weston-image)
+  * [NetSurf](#netsurf)
 * [Abstraction layer libraries](#abstraction-layer-libraries)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -79,6 +82,24 @@ But depending on the platform, specific implementation can be used.
 _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](egl-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="tools">
+
+# Tools
+
+<a name="weston-image">
+
+### weston-image
+
+![](weston-image.png)
+
+<a name="netsurf">
+
+### NetSurf
+
+![](netsurf-wayland.png)
 
 [Back to Top](#contents)
 
