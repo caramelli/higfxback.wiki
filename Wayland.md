@@ -11,6 +11,7 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
 * [Tools](#tools)
   * [weston-image](#weston-image)
   * [NetSurf](#netsurf)
+  * [mpv](#mpv)
 * [Abstraction layer libraries](#abstraction-layer-libraries)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -100,6 +101,12 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 ### NetSurf
 
 ![](netsurf-wayland.png)
+
+<a name="mpv">
+
+### mpv
+
+![](mpv-wayland.png)
 
 [Back to Top](#contents)
 
