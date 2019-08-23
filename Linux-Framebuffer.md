@@ -13,6 +13,8 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
   * [GLFBDev](#glfbdev)
   * [EGL for Linux Framebuffer](#egl-for-linux-framebuffer)
 * [Drawing libraries](#drawing-libraries)
+  * [Cairo](#cairo)
+  * [Evas](#evas)
 * [Tools](#tools)
   * [Fbi, FIM](#fbi-fim)
   * [NetSurf, Links](#netsurf-links)
@@ -141,13 +143,31 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 # Drawing libraries
 
+<a name="cairo">
+
+### Cairo
+
 On **HiGFXback**, _Cairo_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libcairo.so** library_.
 
 <p align="center"><img src="fb-cairo-fbdev.png"></p>
 
 _**cairo-demos**_ programs are available as examples, tests or benchmarks.
 
-![](cairo-demos-linux-framebuffer.png)
+![](cairo-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="evas">
+
+### Evas
+
+On **HiGFXback**, _Evas_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libevas.so** library_.
+
+<p align="center"><img src="fb-evas-fbdev.png"></p>
+
+The _**expedite**_ program is available as examples, tests or benchmarks.
+
+![](evas-linux-framebuffer.png)
 
 [Back to Top](#contents)
 

@@ -12,6 +12,8 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
   * [DirectFBGL](#directfbgl)
   * [EGL for DirectFB](#egl-for-directfb)
 * [Drawing libraries](#drawing-libraries)
+  * [Cairo](#cairo)
+  * [Evas](#evas)
 * [Tools](#tools)
   * [NetSurf, Links](#netsurf-links)
   * [MPlayer](#mplayer)
@@ -142,13 +144,31 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 # Drawing libraries
 
+<a name="cairo">
+
+### Cairo
+
 On **HiGFXback**, _Cairo_ interfaces for _DirectFB_ graphics backend are provided by _**libcairo.so** library_.
 
 <p align="center"><img src="dfb-cairo-directfb.png"></p>
 
 _**cairo-demos**_ programs are available as examples, tests or benchmarks.
 
-![](cairo-demos-directfb.png)
+![](cairo-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="evas">
+
+### Evas
+
+On **HiGFXback**, _Evas_ interfaces for _DirectFB_ graphics backend are provided by _**libevas.so** library_.
+
+<p align="center"><img src="dfb-evas-directfb.png"></p>
+
+The _**expedite**_ program is available as examples, tests or benchmarks.
+
+![](evas-directfb.png)
 
 [Back to Top](#contents)
 

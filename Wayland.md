@@ -8,6 +8,9 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
   * [weston-terminal](#weston-terminal)
   * [weston-clients](#weston-clients)
 * [OpenGL rendering](#opengl-rendering)
+* [Drawing libraries](#drawing-libraries)
+  * [Cairo](#cairo)
+  * [Evas](#evas)
 * [Tools](#tools)
   * [weston-image](#weston-image)
   * [NetSurf](#netsurf)
@@ -83,6 +86,38 @@ But depending on the platform, specific implementation can be used.
 _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](egl-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="drawing-libraries">
+
+# Drawing libraries
+
+<a name="cairo">
+
+### Cairo
+
+On **HiGFXback**, _Cairo_ interfaces for _Wayland_ graphics backend are provided by _**libcairo.so** library_.
+
+<p align="center"><img src="wl-cairo-wayland-shm.png"></p>
+
+_**cairo-demos**_ programs are available as examples, tests or benchmarks.
+
+![](cairo-wayland.png)
+
+[Back to Top](#contents)
+
+<a name="evas">
+
+### Evas
+
+On **HiGFXback**, _Evas_ interfaces for _Wayland_ graphics backend are provided by _**libevas.so** library_.
+
+<p align="center"><img src="wl-evas-wayland-shm.png"></p>
+
+The _**expedite**_ program is available as examples, tests or benchmarks.
+
+![](evas-wayland.png)
 
 [Back to Top](#contents)
 
