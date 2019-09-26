@@ -195,9 +195,9 @@ On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Waylan
 
 <p align="center"><img src="wl-sdl.png"></p>
 
-_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+_**SDL2-test**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
 
-![](sdl-wayland.png)
+![](sdl2-wayland.png)
 
 [Back to Top](#contents)
 

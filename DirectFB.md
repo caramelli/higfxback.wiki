@@ -246,9 +246,13 @@ On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Direct
 
 For _OpenGL_ rendering, note that _EGL for DirectFB_ interfaces can also be used internally by _SDL_ instead of _DirectFBGL_ interfaces.
 
-_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+_**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks on _SDL 1_.
 
 ![](sdl-directfb.png)
+
+_**SDL2-test**_ and _**yagears2**_ programs are available as examples, tests or benchmarks on _SDL 2_.
+
+![](sdl2-directfb.png)
 
 [Back to Top](#contents)
 
