@@ -17,7 +17,7 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
 * [Tools](#tools)
   * [NetSurf, Links](#netsurf-links)
   * [MPlayer](#mplayer)
-* [Abstraction layer libraries](#abstraction-layer-libraries)
+* [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
     * [Some GLUT Applications](#some-glut-applications)
@@ -166,7 +166,7 @@ On **HiGFXback**, _Evas_ interfaces for _DirectFB_ graphics backend are provided
 
 <p align="center"><img src="dfb-evas-directfb.png"></p>
 
-The _**expedite**_ program is available as examples, tests or benchmarks.
+_**expedite**_ program is available as examples, tests or benchmarks.
 
 ![](evas-directfb.png)
 
@@ -190,9 +190,9 @@ The _**expedite**_ program is available as examples, tests or benchmarks.
 
 [Back to Top](#contents)
 
-<a name="abstraction-layer-libraries">
+<a name="graphics-abstraction-layers">
 
-# Abstraction layer libraries
+# Graphics abstraction layers
 
 <a name="glut">
 

@@ -15,12 +15,15 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 * [Drawing libraries](#drawing-libraries)
   * [Cairo](#cairo)
   * [Evas](#evas)
+* [Multimedia frameworks](#multimedia-frameworks)
+  * [GStreamer](#gstreamer)
+  * [Xine](#xine)
 * [Tools](#tools)
   * [Fbi, FIM](#fbi-fim)
   * [NetSurf, Links](#netsurf-links)
   * [FFmpeg, Fbff](#ffmpeg-fbff)
   * [MPlayer](#mplayer)
-* [Abstraction layer libraries](#abstraction-layer-libraries)
+* [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
     * [Some GLUT Applications](#some-glut-applications)
@@ -165,9 +168,45 @@ On **HiGFXback**, _Evas_ interfaces for _Linux Framebuffer_ graphics backend are
 
 <p align="center"><img src="fb-evas-fbdev.png"></p>
 
-The _**expedite**_ program is available as examples, tests or benchmarks.
+_**expedite**_ program is available as examples, tests or benchmarks.
 
 ![](evas-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="multimedia-frameworks">
+
+# Multimedia frameworks
+
+<a name="gstreamer">
+
+### GStreamer
+
+On **HiGFXback**, _GStreamer_ interfaces for _Linux Framebuffer_ graphics backend are provided by:
+ * _**libgstreamer-0.10.so** library_ on _GStreamer 0.10_
+ * _**libgstreamer-1.0.so** library_ on _GStreamer 1_
+
+and rely on _**libgstfbdevsink.so** plugin_ for output.
+
+_**gst-launch-0.10**_ program is available as example on _GStreamer 0.10_.
+
+![](gstreamer-0.10-linux-framebuffer.png)
+
+_**gst-launch-1.0**_ program is available as example on _GStreamer 1_.
+
+![](gstreamer-1.0-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="xine">
+
+### Xine
+
+On **HiGFXback**, _Xine_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libxine.so** library_ and rely on _**xineplug_vo_out_fb.so** plugin_ for output.
+
+_**xine-ui**_ program is available as example.
+
+![](xine-linux-framebuffer.png)
 
 [Back to Top](#contents)
 
@@ -201,9 +240,9 @@ The _**expedite**_ program is available as examples, tests or benchmarks.
 
 [Back to Top](#contents)
 
-<a name="abstraction-layer-libraries">
+<a name="graphics-abstraction-layers">
 
-# Abstraction layer libraries
+# Graphics abstraction layers
 
 <a name="glut">
 
