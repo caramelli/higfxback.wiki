@@ -39,6 +39,7 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
     * [Qt Basics](#qt-basics)
     * [QtWebKit](#qtwebkit)
     * [Some Qt Applications](#some-qt-applications)
+  * [EFL](#efl)
 
 <a name="getting-started">
 
@@ -429,5 +430,19 @@ _**QtTestBrowser**_ program is available as example.
 ![](qupzilla.png) | _**qupzilla**_ web browser
 
 ![](qupzilla-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="efl">
+
+### EFL
+
+Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Linux Framebuffer_ graphics backend.
+
+On **HiGFXback**, _EFL_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libecore_evas.so** and **libelementary.so** libraries_.
+
+<p align="center"><img src="fb-efl.png"></p>
+
+_**elementary-test**_ program is available as example.
 
 [Back to Top](#contents)

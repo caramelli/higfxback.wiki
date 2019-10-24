@@ -33,6 +33,7 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
     * [Qt Basics](#qt-basics)
     * [QtWebKit](#qtwebkit)
     * [Some Qt Applications](#some-qt-applications)
+  * [EFL](#efl)
 
 <a name="getting-started">
 
@@ -393,5 +394,19 @@ _**QtTestBrowser**_ program is available as example.
 ![](qupzilla.png) | _**qupzilla**_ web browser
 
 ![](qupzilla-directfb.png)
+
+[Back to Top](#contents)
+
+<a name="efl">
+
+### EFL
+
+Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _DirectFB_ graphics backend.
+
+On **HiGFXback**, _EFL_ interfaces running on _DirectFB_ graphics backend are provided by _**libecore_evas.so** and **libelementary.so** libraries_.
+
+<p align="center"><img src="dfb-efl.png"></p>
+
+_**elementary-test**_ program is available as example.
 
 [Back to Top](#contents)
