@@ -439,7 +439,7 @@ _**QtTestBrowser**_ program is available as example.
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Linux Framebuffer_ graphics backend.
 
-On **HiGFXback**, _EFL_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libecore_evas.so** and **libelementary.so** libraries_.
+On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libelementary.so** library_.
 
 <p align="center"><img src="fb-efl.png"></p>
 

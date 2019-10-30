@@ -350,8 +350,8 @@ Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine f
 #### Qt Basics
 
 On **HiGFXback**, _Qt_ interfaces running on _DirectFB_ graphics backend are provided by:
-  * _**libQtGui.so**, **libQtOpenGL.so** libraries_ on _Qt 4_
-  * _**libQt5Gui.so**, **libQt5OpenGL.so** libraries_ on _Qt 5_
+  * _**libQtGui.so** and **libQtOpenGL.so** libraries_ on _Qt 4_
+  * _**libQt5Gui.so** and **libQt5OpenGL.so** libraries_ on _Qt 5_
 
 <p align="center"><img src="dfb-qt.png"></p>
 
@@ -403,7 +403,7 @@ _**QtTestBrowser**_ program is available as example.
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _DirectFB_ graphics backend.
 
-On **HiGFXback**, _EFL_ interfaces running on _DirectFB_ graphics backend are provided by _**libecore_evas.so** and **libelementary.so** libraries_.
+On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _DirectFB_ graphics backend are provided by _**libelementary.so** library_.
 
 <p align="center"><img src="dfb-efl.png"></p>
 

@@ -235,7 +235,7 @@ Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine
 
 #### GTK+ Basics
 
-On **HiGFXback**, _GTK+_ interfaces running on _Wayland_ graphics backend are provided by _**libgtk-3.0.so** library_.
+On **HiGFXback**, _GTK+_ interfaces running on _Wayland_ graphics backend are provided by _**libgtk-3.0.so** library_ (which also integrates OpenGL rendering interfaces).
 
 <p align="center"><img src="wl-gtk.png"></p>
 
@@ -286,7 +286,7 @@ Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine f
 
 #### Qt Basics
 
-On **HiGFXback**, _Qt_ interfaces running on _Wayland_ graphics backend are provided by _**libQt5Gui.so** library_.
+On **HiGFXback**, _Qt_ interfaces running on _Wayland_ graphics backend are provided by _**libQt5Gui.so** and **libQt5OpenGL.so** libraries_.
 
 <p align="center"><img src="wl-qt.png"></p>
 
@@ -332,7 +332,7 @@ _**QtTestBrowser**_ program is available as example.
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Wayland_ graphics backend.
 
-On **HiGFXback**, _EFL_ interfaces running on _Wayland_ graphics backend are provided by _**libecore_evas.so** and **libelementary.so** libraries_.
+On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Wayland_ graphics backend are provided by _**libelementary.so** library_.
 
 <p align="center"><img src="wl-efl.png"></p>
 
