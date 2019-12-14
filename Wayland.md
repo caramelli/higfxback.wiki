@@ -32,6 +32,8 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
     * [QtWebKit](#qtwebkit)
     * [Some Qt Applications](#some-qt-applications)
   * [EFL](#efl)
+    * [EFL Basics](#efl-basics)
+    * [Some EFL Applications](#some-efl-applications)
 
 <a name="getting-started">
 
@@ -332,10 +334,26 @@ _**QtTestBrowser**_ program is available as example.
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Wayland_ graphics backend.
 
+<a name="efl-basics">
+
+#### EFL Basics
+
 On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Wayland_ graphics backend are provided by _**libelementary.so** library_.
 
 <p align="center"><img src="wl-efl.png"></p>
 
 _**elementary-test**_ program is available as example.
+
+[Back to Top](#contents)
+
+#### Some EFL Applications
+
+| | |
+--|--
+![](terminology.png) | _**terminology**_ terminal emulator
+
+| | |
+--|--
+![](ephoto.png) | _**ephoto**_ image viewer
 
 [Back to Top](#contents)

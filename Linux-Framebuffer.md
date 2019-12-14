@@ -5,7 +5,7 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 # Contents
 
 * [Getting started](#getting-started)
-  * [fbpad](#fbpad)
+  * [Fbpad](#fbpad)
   * [fb-test-app, fbmark](#fb-test-app-fbmark)
   * [showkey, input-events or evtest](#showkey-input-events-or-evtest)
   * [test-mouse, input-events or evtest](#test-mouse-input-events-or-evtest)
@@ -16,13 +16,15 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
   * [Cairo](#cairo)
   * [Evas](#evas)
 * [Multimedia frameworks](#multimedia-frameworks)
+  * [FFmpeg](#ffmpeg)
   * [GStreamer](#gstreamer)
   * [Xine](#xine)
+  * [VLC](#vlc)
 * [Tools](#tools)
   * [Fbi, FIM](#fbi-fim)
+  * [Fbpdf](#fbpdf)
   * [NetSurf, Links](#netsurf-links)
-  * [FFmpeg, Fbff](#ffmpeg-fbff)
-  * [MPlayer](#mplayer)
+  * [Fbff, MPlayer](#fbff-mplayer)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -40,6 +42,8 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
     * [QtWebKit](#qtwebkit)
     * [Some Qt Applications](#some-qt-applications)
   * [EFL](#efl)
+    * [EFL Basics](#efl-basics)
+    * [Some EFL Applications](#some-efl-applications)
 
 <a name="getting-started">
 
@@ -62,7 +66,7 @@ Note that input driver interfaces used for mouse input events are also accessibl
 
 <a name="fbpad">
 
-### fbpad
+### Fbpad
 
 When starting on _Linux Framebuffer_ graphics backend, _**fbpad**_ terminal emulator is displayed.
 System informations about _Linux Framebuffer_ settings can be get with _**fbset**_.
@@ -179,6 +183,18 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 # Multimedia frameworks
 
+<a name="ffmpeg">
+
+### FFmpeg
+
+On **HiGFXback**, _FFmpeg_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libavformat.so, libavcodec.so, libswscale.so** libraries_ and rely on _**libavdevice.so** library_ for output.
+
+_**ffmpeg**_ program is available as example.
+
+![](ffmpeg-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
 <a name="gstreamer">
 
 ### GStreamer
@@ -211,6 +227,18 @@ _**xine-ui**_ program is available as example.
 
 [Back to Top](#contents)
 
+<a name="vlc">
+
+### VLC
+
+On **HiGFXback**, _VLC_ interfaces for _Linux Framebuffer_ graphics backend are provided by _**libvlc.so** library_ and rely on _**libfb_plugin.so** plugin_ for output.
+
+_**vlc**_ program is available as example.
+
+![](vlc-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
 <a name="tools">
 
 # Tools
@@ -221,23 +249,23 @@ _**xine-ui**_ program is available as example.
 
 ![](fbi-fim.png)
 
+<a name="fbpdf">
+
+### Fbpdf
+
+![](fbpdf.png)
+
 <a name="netsurf-links">
 
 ### NetSurf, Links
 
 ![](netsurf-links-linux-framebuffer.png)
 
-<a name="ffmpeg-fbff">
+<a name="fbff-mplayer">
 
-### FFmpeg, Fbff
+### Fbff, MPlayer
 
-![](ffmpeg-fbff.png)
-
-<a name="mplayer">
-
-### MPlayer
-
-![](mplayer-linux-framebuffer.png)
+![](fbff-mplayer-linux-framebuffer.png)
 
 [Back to Top](#contents)
 
@@ -439,10 +467,30 @@ _**QtTestBrowser**_ program is available as example.
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Linux Framebuffer_ graphics backend.
 
+<a name="efl-basics">
+
+#### EFL Basics
+
 On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libelementary.so** library_.
 
 <p align="center"><img src="fb-efl.png"></p>
 
 _**elementary-test**_ program is available as example.
+
+![](efl-elementary-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
+<a name="some-efl-applications">
+
+#### Some EFL Applications
+
+| | |
+--|--
+![](terminology.png) | _**terminology**_ terminal emulator
+
+| | |
+--|--
+![](ephoto.png) | _**ephoto**_ image viewer
 
 [Back to Top](#contents)
