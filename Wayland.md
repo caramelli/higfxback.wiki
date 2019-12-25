@@ -342,7 +342,7 @@ On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Wayland_ graphi
 
 <p align="center"><img src="wl-efl.png"></p>
 
-_**elementary-test**_ program is available as example.
+_**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 [Back to Top](#contents)
 

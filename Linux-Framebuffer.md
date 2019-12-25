@@ -368,7 +368,7 @@ On **HiGFXback**, _GTK+_ interfaces running on _Linux Framebuffer_ graphics back
 
 For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _GTK+_ instead of _GLFBDev_ interfaces.
 
-_**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_,  _**yagears**_ programs are available as examples, tests or benchmarks.
+_**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](gtk-linux-framebuffer.png)
 
@@ -475,7 +475,9 @@ On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Linux Framebuff
 
 <p align="center"><img src="fb-efl.png"></p>
 
-_**elementary-test**_ program is available as example.
+For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can also be used internally by _EFL_ with _Elementary_ instead of _GLFBDev_ interfaces.
+
+_**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](efl-elementary-linux-framebuffer.png)
 

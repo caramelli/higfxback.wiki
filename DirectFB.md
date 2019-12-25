@@ -413,7 +413,9 @@ On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _DirectFB_ graph
 
 <p align="center"><img src="dfb-efl.png"></p>
 
-_**elementary-test**_ program is available as example.
+For _OpenGL_ rendering, note that _EGL for Linux DirectFB_ interfaces can also be used internally by _EFL_ with _Elementary_ instead of _DirectFBGL_ interfaces.
+
+_**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 [Back to Top](#contents)
 
