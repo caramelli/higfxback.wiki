@@ -14,9 +14,13 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
 * [Drawing libraries](#drawing-libraries)
   * [Cairo](#cairo)
   * [Evas](#evas)
+* [Multimedia frameworks](#multimedia-frameworks)
+  * [GStreamer](#gstreamer)
+  * [Xine](#xine)
+  * [DirectFB-media](#directfb-media)
 * [Tools](#tools)
   * [NetSurf, Links](#netsurf-links)
-  * [MPlayer](#mplayer)
+  * [DFBSee, ilixi_player, MPlayer](#dfbsee-ilixi_player-mplayer)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
     * [GLUT Basics](#glut-basics)
@@ -175,6 +179,48 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 [Back to Top](#contents)
 
+<a name="multimedia-frameworks">
+
+# Multimedia frameworks
+
+<a name="gstreamer">
+
+### GStreamer
+
+On **HiGFXback**, _GStreamer_ interfaces for _DirectFB_ graphics backend are provided by:
+ * _**libgstreamer-0.10.so** library_ on _GStreamer 0.10_
+ * _**libgstreamer-1.0.so** library_ on _GStreamer 1_
+
+and rely on _**libgstdfbvideosink.so** plugin_ for output.
+
+_**gst-launch-0.10**_ program is available as example on _GStreamer 0.10_.
+
+_**gst-launch-1.0**_ program is available as example on _GStreamer 1_.
+
+[Back to Top](#contents)
+
+<a name="xine">
+
+### Xine
+
+On **HiGFXback**, _Xine_ interfaces for _DirectFB_ graphics backend are provided by _**libxine.so** library_ and rely on _**xineplug_vo_out_directfb.so** plugin_ for output.
+
+_**xine-ui**_ program is available as example.
+
+[Back to Top](#contents)
+
+<a name="directfb-media">
+
+### DirectFB-media
+
+On **HiGFXback**, _DirectFBVideoProvider_ interfaces are provided.
+
+_**df_video_sample**_ program is available as example.
+
+![](directfbvideoprovider.png)
+
+[Back to Top](#contents)
+
 <a name="tools">
 
 # Tools
@@ -185,11 +231,11 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 ![](netsurf-links-directfb.png)
 
-<a name="mplayer">
+<a name="dfbsee-ilixi_player-mplayer">
 
-### MPlayer
+### DFBSee, ilixi_player, MPlayer
 
-![](mplayer-directfb.png)
+![](dfbsee-ilixi_player-mplayer-directfb.png)
 
 [Back to Top](#contents)
 
