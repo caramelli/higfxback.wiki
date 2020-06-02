@@ -7,6 +7,7 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
 * [Getting started](#getting-started)
   * [weston-terminal](#weston-terminal)
   * [weston-clients](#weston-clients)
+* [Vulkan rendering](#vulkan-rendering)
 * [OpenGL rendering](#opengl-rendering)
 * [Drawing libraries](#drawing-libraries)
   * [Cairo](#cairo)
@@ -72,11 +73,35 @@ Programs running on _Wayland_ graphics backend are available as examples, tests 
 
 [Back to Top](#contents)
 
+<a name="vulkan-rendering">
+
+# Vulkan rendering
+
+For display rendering with _Wayland_ graphics backend, _Vulkan_ implementation in _**libvulkan.so** library_ (loading library from _Vulkan-Loader_) and its ICD (Installable Client Driver) relies on _Wayland WSI_ interface.
+
+On **HiGFXback**, _Wayland WSI_ interfaces (Window System Integration for _Wayland_) are used with one of the following ICD selected with `VK_ICD_FILENAMES` environment variable:
+  * _SwiftShader_ associated to _**swiftshader_icd.json** manifest file_
+  * _Kazan_ associated to _**kazan_icd.json** manifest file_
+
+But depending on the platform, specific ICD can be used.
+
+<p align="center"><img src="wl-vulkan.png"></p>
+
+_**Vulkan-Tools**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
+
+![](vulkan-wayland.png)
+
+[Back to Top](#contents)
+
 <a name="opengl-rendering">
 
 # OpenGL rendering
 
 For display rendering with _Wayland_ graphics backend, _OpenGL_ implementation in _**libGL.so** library_, but also _OpenGL ES 1.1 CM_ implementation in _**libGLESv1_CM.so** library_ and _OpenGL ES 2.0_ implementation in _**libGLESv2.so** library_, rely on _EGL for Wayland_ interface.
+
+Loading libraries can be used:
+  * _**libGLEW.so** library_ from _GLEW_ (OpenGL Extension Wrangler)
+  * _**libepoxy.so** library_ from _Epoxy_
 
 On **HiGFXback**, _EGL for Wayland_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
   * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
@@ -343,6 +368,8 @@ On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Wayland_ graphi
 <p align="center"><img src="wl-efl.png"></p>
 
 _**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
+
+![](efl-elementary-wayland.png)
 
 [Back to Top](#contents)
 

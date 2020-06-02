@@ -9,6 +9,7 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
   * [fb-test-app, fbmark](#fb-test-app-fbmark)
   * [showkey, input-events or evtest](#showkey-input-events-or-evtest)
   * [test-mouse, input-events or evtest](#test-mouse-input-events-or-evtest)
+* [Vulkan rendering](#vulkan-rendering)
 * [OpenGL rendering](#opengl-rendering)
   * [GLFBDev](#glfbdev)
   * [EGL for Linux Framebuffer](#egl-for-linux-framebuffer)
@@ -105,11 +106,35 @@ Programs are available for testing mouse input interfaces used by components run
 
 [Back to Top](#contents)
 
+<a name="vulkan-rendering">
+
+# Vulkan rendering
+
+For display rendering with _Linux Framebuffer_ graphics backend, _Vulkan_ implementation in _**libvulkan.so** library_ (loading library from _Vulkan-Loader_) and its ICD (Installable Client Driver) relies on _FBDev WSI_ interface.
+
+On **HiGFXback**, _FBDev WSI_ interfaces (Window System Integration for _Linux Framebuffer_) are used with one of the following ICD selected with `VK_ICD_FILENAMES` environment variable:
+  * _SwiftShader_ associated to _**swiftshader_icd.json** manifest file_
+  * _Kazan_ associated to _**kazan_icd.json** manifest file_
+
+But depending on the platform, specific ICD can be used.
+
+<p align="center"><img src="fb-vulkan.png"></p>
+
+_**Vulkan-Tools**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
+
+![](vulkan-linux-framebuffer.png)
+
+[Back to Top](#contents)
+
 <a name="opengl-rendering">
 
 # OpenGL rendering
 
 For display rendering with _Linux Framebuffer_ graphics backend, _OpenGL_ implementation in _**libGL.so** library_, but also _OpenGL ES 1.1 CM_ implementation in _**libGLESv1_CM.so** library_ and _OpenGL ES 2.0_ implementation in _**libGLESv2.so** library_, rely on _GLFBDev_ or _EGL for Linux Framebuffer_ interfaces.
+
+Loading libraries can be used:
+  * _**libGLEW.so** library_ from _GLEW_ (OpenGL Extension Wrangler)
+  * _**libepoxy.so** library_ from _Epoxy_
 
 <a name="glfbdev">
 
