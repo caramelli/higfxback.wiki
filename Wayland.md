@@ -104,8 +104,8 @@ Loading libraries can be used:
   * _**libepoxy.so** library_ from _Epoxy_
 
 On **HiGFXback**, _EGL for Wayland_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
-  * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
-  * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
+  * _Mesa_ with _**libEGL.so `->` libmesaEGL.so**, **libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
+  * _SwiftShader_ with _**libEGL.so `->` libswiftshaderEGL.so**, **libGLESv1_CM.so `->` libswiftshaderGLESv1_CM.so**, **libGLESv2.so `->` libswiftshaderGLESv2.so** libraries_
 
 But depending on the platform, specific implementation can be used.
 

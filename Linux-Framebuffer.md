@@ -141,8 +141,8 @@ Loading libraries can be used:
 ### GLFBDev
 
 On **HiGFXback**, _GLFBDev_ interfaces (_OpenGL_ extension for _Linux Framebuffer_) are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
-  * _Mesa_ with _**libGL.so `->` libMesaGL.so** library_
-  * _TinyGL_ with _**libGL.so `->` libTinyGL.so** library_
+  * _Mesa_ with _**libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
+  * _TinyGL_ with _**libGL.so `->` libtinyGL.so** library_
 
 But depending on the platform, specific implementation can be used.
 
@@ -159,8 +159,8 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 ### EGL for Linux Framebuffer
 
 On **HiGFXback**, EGL for _Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
-  * _Mesa_ with _**libEGL.so `->` libMesaEGL.so** library_
-  * _TinyGL_ with _**libEGL.so `->` libTinyEGL.so** library_
+  * _Mesa_ with _**libEGL.so `->` libmesaEGL.so**, **libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
+  * _SwiftShader_ with _**libEGL.so `->` libswiftshaderEGL.so**, **libGLESv1_CM.so `->` libswiftshaderGLESv1_CM.so**, **libGLESv2.so `->` libswiftshaderGLESv2.so** libraries_
 
 But depending on the platform, specific implementation can be used.
 
