@@ -28,23 +28,12 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
   * [Fbff, MPlayer](#fbff-mplayer)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
-    * [GLUT Basics](#glut-basics)
-    * [Some GLUT Applications](#some-glut-applications)
   * [SDL](#sdl)
-    * [SDL Basics](#sdl-basics)
-    * [Some SDL Applications](#some-sdl-applications)
 * [User interface toolkits](#user-interface-toolkits)
   * [GTK+](#gtk)
-    * [GTK+ Basics](#gtk-basics)
-    * [WebKitGTK+](#webkitgtk)
-    * [Some GTK+ Applications](#some-gtk-applications)
   * [Qt](#qt)
-    * [Qt Basics](#qt-basics)
-    * [QtWebKit](#qtwebkit)
-    * [Some Qt Applications](#some-qt-applications)
   * [EFL](#efl)
-    * [EFL Basics](#efl-basics)
-    * [Some EFL Applications](#some-efl-applications)
+* [Applications](#applications)
 
 <a name="getting-started">
 
@@ -302,10 +291,6 @@ _**vlc**_ program is available as example.
 
 ### GLUT
 
-<a name="glut-basics">
-
-#### GLUT Basics
-
 On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
   * _MesaGLUT_ with _**libglut.so `->` libmesaglut.so** library_
   * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
@@ -320,27 +305,9 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 [Back to Top](#contents)
 
-<a name="some-glut-applications">
-
-#### Some GLUT Applications
-
-| | |
---|--
-![](billardgl.png) | _**billard-gl**_ emulation game
-
-| | |
---|--
-![](trend.png) | _**trend**_ graph tool
-
-[Back to Top](#contents)
-
 <a name="sdl">
 
 ### SDL
-
-<a name="sdl-basics">
-
-#### SDL Basics
 
 On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libSDL.so** library_.
 
@@ -351,24 +318,6 @@ For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can als
 _**SDL-test**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](sdl-linux-framebuffer.png)
-
-[Back to Top](#contents)
-
-<a name="some-sdl-applications">
-
-#### Some SDL Applications
-
-| | |
---|--
-![](ffplay.png) | _**ffplay**_ multimedia player
-
-![](ffplay-linux-framebuffer.png)
-
-| | |
---|--
-![](qemu.png) | _**qemu**_ machine emulator
-
-![](qemu-linux-framebuffer.png)
 
 [Back to Top](#contents)
 
@@ -383,10 +332,6 @@ _**SDL-test**_ and _**yagears**_ programs are available as examples, tests or be
 Graphical user interfaces can rely on _GTK+_ (Gimp ToolKit) using the port for _Linux Framebuffer_ graphics backend.
 Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine for _GTK+_.
 
-<a name="gtk-basics">
-
-#### GTK+ Basics
-
 On **HiGFXback**, _GTK+_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libgtk-2.0.so** and **libgtkgl-2.0.so** libraries_.
 
 <p align="center"><img src="fb-gtk.png"></p>
@@ -396,12 +341,6 @@ For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can als
 _**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](gtk-linux-framebuffer.png)
-
-[Back to Top](#contents)
-
-<a name="webkitgtk">
-
-#### WebKitGTK+
 
 On **HiGFXback**, _WebKitGTK+_ interfaces for _GTK+_ with _Linux Framebuffer_ graphics backend are provided by _**libwebkitgtk-2.0.so** library_.
 
@@ -415,32 +354,12 @@ _**GtkLauncher**_ program is available as example.
 
 [Back to Top](#contents)
 
-<a name="some-gtk-applications">
-
-#### Some GTK+ Applications
-
-| | |
---|--
-![](gimp.png) | _**gimp**_ image editor
-
-| | |
---|--
-![](midori.png) | _**midori**_ web browser
-
-![](midori-linux-framebuffer.png)
-
-[Back to Top](#contents)
-
 <a name="qt">
 
 ### Qt
 
 Graphical user interfaces can rely on _Qt_ (Q toolKit) using the port for _Linux Framebuffer_ graphics backend.
 Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine for _Qt_.
-
-<a name="qt-basics">
-
-#### Qt Basics
 
 On **HiGFXback**, _Qt_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libQtGui.so** and **libQtOpenGL.so** libraries_.
 
@@ -451,12 +370,6 @@ For _OpenGL_ rendering, note that _EGL for Linux Framebuffer_ interfaces can als
 _**qtdemo**_, _**qt-examples**_, _**qtperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](qt-linux-framebuffer.png)
-
-[Back to Top](#contents)
-
-<a name="qtwebkit">
-
-#### QtWebKit
 
 On **HiGFXback**, _QtWebKit_ interfaces for _Qt_ with _Linux Framebuffer_ graphics backend are provided by _**libQtWebKit.so** library_.
 
@@ -470,31 +383,11 @@ _**QtTestBrowser**_ program is available as example.
 
 [Back to Top](#contents)
 
-<a name="some-qt-applications">
-
-#### Some Qt Applications
-
-| | |
---|--
-![](natron.png) | _**natron**_ compositing tool
-
-| | |
---|--
-![](qupzilla.png) | _**qupzilla**_ web browser
-
-![](qupzilla-linux-framebuffer.png)
-
-[Back to Top](#contents)
-
 <a name="efl">
 
 ### EFL
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Linux Framebuffer_ graphics backend.
-
-<a name="efl-basics">
-
-#### EFL Basics
 
 On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Linux Framebuffer_ graphics backend are provided by _**libelementary.so** library_.
 
@@ -508,16 +401,32 @@ _**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are 
 
 [Back to Top](#contents)
 
-<a name="some-efl-applications">
+<a name="applications">
 
-#### Some EFL Applications
-
-| | |
---|--
-![](terminology.png) | _**terminology**_ terminal emulator
+# Applications
 
 | | |
 --|--
-![](ephoto.png) | _**ephoto**_ image viewer
+![](ffplay.png) | _**ffplay**_ multimedia player
+
+![](ffplay-linux-framebuffer.png)
+
+| | |
+--|--
+![](qemu.png) | _**qemu**_ machine emulator
+
+![](qemu-linux-framebuffer.png)
+
+| | |
+--|--
+![](midori.png) | _**midori**_ web browser
+
+![](midori-linux-framebuffer.png)
+
+| | |
+--|--
+![](qupzilla.png) | _**qupzilla**_ web browser
+
+![](qupzilla-linux-framebuffer.png)
 
 [Back to Top](#contents)

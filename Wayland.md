@@ -18,23 +18,13 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
   * [mpv](#mpv)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
   * [GLUT](#glut)
-    * [GLUT Basics](#glut-basics)
-    * [Some GLUT Applications](#some-glut-applications)
   * [SDL](#sdl)
-    * [SDL Basics](#sdl-basics)
-    * [Some SDL Applications](#some-sdl-applications)
+  * [GLFW](#glfw)
 * [User interface toolkits](#user-interface-toolkits)
   * [GTK+](#gtk)
-    * [GTK+ Basics](#gtk-basics)
-    * [WebKitGTK+](#webkitgtk)
-    * [Some GTK+ Applications](#some-gtk-applications)
   * [Qt](#qt)
-    * [Qt Basics](#qt-basics)
-    * [QtWebKit](#qtwebkit)
-    * [Some Qt Applications](#some-qt-applications)
   * [EFL](#efl)
-    * [EFL Basics](#efl-basics)
-    * [Some EFL Applications](#some-efl-applications)
+* [Applications](#applications)
 
 <a name="getting-started">
 
@@ -181,10 +171,6 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 ### GLUT
 
-<a name="glut-basics">
-
-#### GLUT Basics
-
 On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Wayland_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
   * _FreeGLUT_ with _**libglut.so `->` libfreeglut.so** library_
   * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
@@ -197,27 +183,9 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 [Back to Top](#contents)
 
-<a name="some-glut-applications">
-
-#### Some GLUT Applications
-
-| | |
---|--
-![](billardgl.png) | _**billard-gl**_ emulation game
-
-| | |
---|--
-![](trend.png) | _**trend**_ graph tool
-
-[Back to Top](#contents)
-
 <a name="sdl">
 
 ### SDL
-
-<a name="sdl-basics">
-
-#### SDL Basics
 
 On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _Wayland_ graphics backend are provided by _**libSDL2.so** library_.
 
@@ -229,21 +197,17 @@ _**SDL2-test**_ and _**yagears2**_ programs are available as examples, tests or 
 
 [Back to Top](#contents)
 
-<a name="some-sdl-applications">
+<a name="glfw">
 
-#### Some SDL Applications
+### GLFW
 
-| | |
---|--
-![](ffplay.png) | _**ffplay**_ multimedia player
+On **HiGFXback**, _GLFW (Graphics Library FrameWork)_ interfaces running on _Wayland_ graphics backend are provided by _**libglfw.so** library_.
 
-![](ffplay-wayland.png)
+<p align="center"><img src="wl-glfw.png"></p>
 
-| | |
---|--
-![](qemu.png) | _**qemu**_ machine emulator
+_**GLFW-examples**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
 
-![](qemu-wayland.png)
+![](glfw-wayland.png)
 
 [Back to Top](#contents)
 
@@ -258,10 +222,6 @@ _**SDL2-test**_ and _**yagears2**_ programs are available as examples, tests or 
 Graphical user interfaces can rely on _GTK+_ (Gimp ToolKit) using the port for _Wayland_ graphics backend.
 Web rendering can then rely on _WebKitGTK+_, a port of the WebKit browser engine for _GTK+_.
 
-<a name="gtk-basics">
-
-#### GTK+ Basics
-
 On **HiGFXback**, _GTK+_ interfaces running on _Wayland_ graphics backend are provided by _**libgtk-3.0.so** library_ (which also integrates OpenGL rendering interfaces).
 
 <p align="center"><img src="wl-gtk.png"></p>
@@ -269,12 +229,6 @@ On **HiGFXback**, _GTK+_ interfaces running on _Wayland_ graphics backend are pr
 _**gtk-demo**_, _**gtk-tests**_, _**gtkperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](gtk-wayland.png)
-
-[Back to Top](#contents)
-
-<a name="webkitgtk">
-
-#### WebKitGTK+
 
 On **HiGFXback**, _WebKitGTK+_ interfaces for _GTK+_ with _Wayland_ graphics backend are provided by _**libwebkitgtk-3.0.so** library_.
 
@@ -286,32 +240,12 @@ _**GtkLauncher**_ program is available as example.
 
 [Back to Top](#contents)
 
-<a name="some-gtk-applications">
-
-#### Some GTK+ Applications
-
-| | |
---|--
-![](gimp.png) | _**gimp**_ image editor
-
-| | |
---|--
-![](midori.png) | _**midori**_ web browser
-
-![](midori-wayland.png)
-
-[Back to Top](#contents)
-
 <a name="qt">
 
 ### Qt
 
 Graphical user interfaces can rely on _Qt_ (Q toolKit) using the port for _Wayland_ graphics backend.
 Web rendering can then rely on _QtWebKit_, a port of the WebKit browser engine for _Qt_.
-
-<a name="qt-basics">
-
-#### Qt Basics
 
 On **HiGFXback**, _Qt_ interfaces running on _Wayland_ graphics backend are provided by _**libQt5Gui.so** and **libQt5OpenGL.so** libraries_.
 
@@ -320,12 +254,6 @@ On **HiGFXback**, _Qt_ interfaces running on _Wayland_ graphics backend are prov
 _**qtdemo**_, _**qt-examples**_, _**qtperf**_ and _**yagears**_ programs are available as examples, tests or benchmarks.
 
 ![](qt-wayland.png)
-
-[Back to Top](#contents)
-
-<a name="qtwebkit">
-
-#### QtWebKit
 
 On **HiGFXback**, _QtWebKit_ interfaces for _Qt_ with _Wayland_ graphics backend are provided by _**libQt5WebKit.so** library_.
 
@@ -337,31 +265,11 @@ _**QtTestBrowser**_ program is available as example.
 
 [Back to Top](#contents)
 
-<a name="some-qt-applications">
-
-#### Some Qt Applications
-
-| | |
---|--
-![](natron.png) | _**natron**_ compositing tool
-
-| | |
---|--
-![](qupzilla.png) | _**qupzilla**_ web browser
-
-![](qupzilla-wayland.png)
-
-[Back to Top](#contents)
-
 <a name="efl">
 
 ### EFL
 
 Graphical user interfaces can rely on _EFL_ (Enlightenment Foundation Libraries) with _Elementary_ using the port for _Wayland_ graphics backend.
-
-<a name="efl-basics">
-
-#### EFL Basics
 
 On **HiGFXback**, _EFL_ with _Elementary_ interfaces running on _Wayland_ graphics backend are provided by _**libelementary.so** library_.
 
@@ -373,14 +281,32 @@ _**elementary-test**_, _**elementary-examples**_ and _**yagears**_ programs are 
 
 [Back to Top](#contents)
 
-#### Some EFL Applications
+<a name="applications">
+
+# Applications
 
 | | |
 --|--
-![](terminology.png) | _**terminology**_ terminal emulator
+![](ffplay.png) | _**ffplay**_ multimedia player
+
+![](ffplay-wayland.png)
 
 | | |
 --|--
-![](ephoto.png) | _**ephoto**_ image viewer
+![](qemu.png) | _**qemu**_ machine emulator
+
+![](qemu-wayland.png)
+
+| | |
+--|--
+![](midori.png) | _**midori**_ web browser
+
+![](midori-wayland.png)
+
+| | |
+--|--
+![](qupzilla.png) | _**qupzilla**_ web browser
+
+![](qupzilla-wayland.png)
 
 [Back to Top](#contents)
