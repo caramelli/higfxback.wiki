@@ -1,4 +1,4 @@
-Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics backend!
+Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ graphics backend!
 
 <a name="contents">
 
@@ -7,8 +7,8 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 * [Getting started](#getting-started)
   * [Fbpad](#fbpad)
   * [fb-test-app, fbmark](#fb-test-app-fbmark)
-  * [showkey, input-events or evtest](#showkey-input-events-or-evtest)
-  * [test-mouse, input-events or evtest](#test-mouse-input-events-or-evtest)
+  * [showkey, input-events](#showkey-input-events)
+  * [test-mouse, input-events](#test-mouse-input-events)
 * [Vulkan rendering](#vulkan-rendering)
 * [OpenGL rendering](#opengl-rendering)
   * [GLFBDev](#glfbdev)
@@ -41,7 +41,7 @@ Welcome to [**HiGFXback**](Home) with the _Linux Framebuffer_ (fbdev) graphics b
 
 Components running on _Linux Framebuffer_ graphics backend just use the _Linux Framebuffer_ graphics driver interface (`/dev/fb0`). As they directly access the memory of the display device, there is no compositing windowing system.
 
-If the current graphics backend used on **HiGFXback** is not _Linux Framebuffer_, switch on it with `startfb` **HiGFXback** command.
+If the current graphics backend used on **HiGFXback** is not _Linux Framebuffer_, switch on it with `startfb` command.
 
 <p align="center"><img src="fb.png"></p>
 
@@ -75,23 +75,23 @@ Programs running on _Linux Framebuffer_ graphics backend are available as exampl
 
 [Back to Top](#contents)
 
-<a name="showkey-input-events-or-evtest">
+<a name="showkey-input-events">
 
-### showkey, input-events or evtest
+### showkey, input-events
 
 Programs are available for testing keyboard input interfaces used by components running on _Linux Framebuffer_ graphics backend.
 
-![](showkey-input-events-or-evtest.png)
+![](showkey-input-events.png)
 
 [Back to Top](#contents)
 
-<a name="test-mouse-input-events-or-evtest">
+<a name="test-mouse-input-events">
 
-### test-mouse, input-events or evtest
+### test-mouse, input-events
 
 Programs are available for testing mouse input interfaces used by components running on _Linux Framebuffer_ graphics backend.
 
-![](test-mouse-input-events-or-evtest.png)
+![](test-mouse-input-events.png)
 
 [Back to Top](#contents)
 
@@ -129,7 +129,7 @@ Loading libraries can be used:
 
 ### GLFBDev
 
-On **HiGFXback**, _GLFBDev_ interfaces (_OpenGL_ extension for _Linux Framebuffer_) are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+On **HiGFXback**, _GLFBDev_ interfaces (_OpenGL_ extension for _Linux Framebuffer_) are used with one of the following implementation selected with `alternatives-GL` command:
   * _Mesa_ with _**libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
   * _TinyGL_ with _**libGL.so `->` libtinyGL.so** library_
 
@@ -147,7 +147,7 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 ### EGL for Linux Framebuffer
 
-On **HiGFXback**, EGL for _Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+On **HiGFXback**, EGL for _Linux Framebuffer_ interfaces are used with one of the following implementation selected with `alternatives-GL` command:
   * _Mesa_ with _**libEGL.so `->` libmesaEGL.so**, **libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
   * _SwiftShader_ with _**libEGL.so `->` libswiftshaderEGL.so**, **libGLESv1_CM.so `->` libswiftshaderGLESv1_CM.so**, **libGLESv2.so `->` libswiftshaderGLESv2.so** libraries_
 
@@ -291,7 +291,7 @@ _**vlc**_ program is available as example.
 
 ### GLUT
 
-On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Linux Framebuffer_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` command:
   * _MesaGLUT_ with _**libglut.so `->` libmesaglut.so** library_
   * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
 

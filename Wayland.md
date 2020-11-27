@@ -32,7 +32,7 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
 
 Components running on _Wayland_ graphics backend are based on _**libwayland-client.so** library_ for the communication with _**weston**_, the _Wayland_ compositor.
 
-If the current graphics backend used on **HiGFXback** is not _Wayland_, switch on it with `startwl` **HiGFXback** command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**weston**_ for the display:
+If the current graphics backend used on **HiGFXback** is not _Wayland_, switch on it with `startwl` command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**weston**_ for the display:
   * _Linux Framebuffer_ interface (`/dev/fb0`) with _**weston fbdev-backend.so** plugin_
   * _KMS/DRM_ interface with (`/dev/dri/card0`) _**weston drm-backend.so** plugin_
 
@@ -93,7 +93,7 @@ Loading libraries can be used:
   * _**libGLEW.so** library_ from _GLEW_ (OpenGL Extension Wrangler)
   * _**libepoxy.so** library_ from _Epoxy_
 
-On **HiGFXback**, _EGL for Wayland_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+On **HiGFXback**, _EGL for Wayland_ interfaces are used with one of the following implementation selected with `alternatives-GL` command:
   * _Mesa_ with _**libEGL.so `->` libmesaEGL.so**, **libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
   * _SwiftShader_ with _**libEGL.so `->` libswiftshaderEGL.so**, **libGLESv1_CM.so `->` libswiftshaderGLESv1_CM.so**, **libGLESv2.so `->` libswiftshaderGLESv2.so** libraries_
 
@@ -171,7 +171,7 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 ### GLUT
 
-On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Wayland_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _Wayland_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` command:
   * _FreeGLUT_ with _**libglut.so `->` libfreeglut.so** library_
   * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
 

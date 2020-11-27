@@ -37,7 +37,7 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
 
 Components running on _DirectFB_ graphics backend are based on _**libdirectfb.so** library_. Compositing windowing system is performed by the default _**libdirectfb.so** window manager module_ with _**libidirectfbwindows_default.so** plugin_. Cooperation between various process is achieved through the _**fusion.ko** kernel module_.
 
-If the current graphics backend used on **HiGFXback** is not _DirectFB_, switch on it with `startdfb` **HiGFXback** command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for the display:
+If the current graphics backend used on **HiGFXback** is not _DirectFB_, switch on it with `startdfb` command. Select one of the following graphics driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for the display:
   * _Linux Framebuffer_ interface (`/dev/fb0`) handled with _**libdirectfb_fbdev.so** plugin_
   * _KMS/DRM_ interface (`/dev/dri/card0`) handled with _**libdirectfb_drmkms.so** plugin_
 
@@ -45,7 +45,7 @@ But depending on the platform, it's possible to use specific graphics driver int
 
 <p align="center"><img src="dfb.png"></p>
 
-When starting on _DirectFB_ graphics backend with `startdfb` **HiGFXback** command, select one of the following input driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for managing the keyboard:
+When starting on _DirectFB_ graphics backend with `startdfb` command, select one of the following input driver interface available on **HiGFXback** and used by _**libdirectfb.so** library_ for managing the keyboard:
   * _console_ interface (`/dev/tty0`) handled with _**libdirectfb_keyboard.so** plugin_
   * _event device_ interface (`/dev/input/event0`) handled with _**libdirectfb_linux_input.so** plugin_
 
@@ -129,7 +129,7 @@ Loading libraries can be used:
 
 ### DirectFBGL
 
-On **HiGFXback**, _DirectFBGL_ interfaces (_OpenGL_ extension for _DirectFB_) are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command:
+On **HiGFXback**, _DirectFBGL_ interfaces (_OpenGL_ extension for _DirectFB_) are used with one of the following implementation selected with `alternatives-GL` command:
   * _Mesa_ with _**libidirectfbgl.so `->` libidirectfbgl_mesa.so** plugin_ and _**libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
   * _TinyGL_ with _**libidirectfbgl.so `->` libidirectfbgl_tinygl.so** plugin_ and _**libGL.so `->` libtinyGL.so** library_
 
@@ -147,7 +147,7 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 
 ### EGL for DirectFB
 
-On **HiGFXback**, _EGL for DirectFB_ interfaces are used with one of the following implementation selected with `alternatives-GL` **HiGFXback** command):
+On **HiGFXback**, _EGL for DirectFB_ interfaces are used with one of the following implementation selected with `alternatives-GL`:
   * _Mesa_ with _**libEGL.so `->` libmesaEGL.so**, **libGL.so `->` libmesaGL.so**, **libGLESv1_CM.so `->` libmesaGLESv1_CM.so**, **libGLESv2.so `->` libmesaGLESv2.so** libraries_
   * _SwiftShader_ with _**libEGL.so `->` libswiftshaderEGL.so**, **libGLESv1_CM.so `->` libswiftshaderGLESv1_CM.so**, **libGLESv2.so `->` libswiftshaderGLESv2.so** libraries_
 
@@ -261,7 +261,7 @@ _**df_video_sample**_ program is available as example.
 
 ### GLUT
 
-On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _DirectFB_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` **HiGFXback** command:
+On **HiGFXback**, _GLUT (openGL Utility Toolkit)_ interfaces running on _DirectFB_ graphics backend are provided by one of the following implementation selected with `alternatives-glut` command:
   * _MesaGLUT_ with _**libglut.so `->` libmesaglut.so** library_
   * _TinyGLUT_ with _**libglut.so `->` libtinyglut.so** library_
 
