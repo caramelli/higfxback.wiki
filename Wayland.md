@@ -77,7 +77,7 @@ But depending on the platform, specific ICD can be used.
 
 <p align="center"><img src="wl-vulkan.png"></p>
 
-_**Vulkan-Tools**_, _**Vulkan-Examples**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
+_**Vulkan-Tools**_, _**Vulkan-Examples**_, _**vkcube2**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
 
 ![](vulkan-wayland.png)
 

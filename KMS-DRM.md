@@ -8,7 +8,9 @@ Welcome to [**HiGFXback**](Home) with the _KMS/DRM_ graphics backend!
   * [Kmscon](#kmscon)
   * [drm-tests, drm-howto](#drm-tests-drm-howto)
   * [evtest, libevdev-events](#evtest-libevdev-events)
+* [Vulkan rendering](#vulkan-rendering)
 * [OpenGL rendering](#opengl-rendering)
+* [Graphics abstraction layers](#graphics-abstraction-layers)
 
 <a name="getting-started">
 
@@ -61,6 +63,34 @@ Programs are available for testing _event device_ input interfaces used by compo
 
 [Back to Top](#contents)
 
+<a name="vulkan-rendering">
+
+# Vulkan rendering
+
+For display rendering with _KMS/DRM_ graphics backend, _Vulkan_ implementation in _**libvulkan.so** library_ (loading library from _Vulkan-Loader_) and its ICD (Installable Client Driver) relies on _Direct-to-Display WSI_ interface.
+
+On **HiGFXback**, _Direct-to-Display WSI_ interfaces (Window System Integration for _KMS/DRM_) are used with one of the following ICD selected with `VK_ICD_FILENAMES` environment variable:
+  * _SwiftShader_ associated to _**swiftshader_icd.json** manifest file_
+  * _Kazan_ associated to _**kazan_icd.json** manifest file_
+
+But depending on the platform, specific ICD can be used.
+
+<p align="center"><img src="drm-vulkan.png"></p>
+
+_**Vulkan-Tools**_, _**Vulkan-Examples**_, _**vkcube2**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
+
+> vkcube
+
+> /drm/share/Vulkan-Examples/vulkanscene
+
+> vkcube2 -m khr -k 0:0:0
+
+> yagears2-vk -w vk-d2d
+
+![](vulkan-kms-drm.png)
+
+[Back to Top](#contents)
+
 <a name="opengl-rendering">
 
 # OpenGL rendering
@@ -90,5 +120,31 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 > yagears -b egl-drm -e glesv2
 
 ![](egl-kms-drm.png)
+
+[Back to Top](#contents)
+
+<a name="graphics-abstraction-layers">
+
+# Graphics abstraction layers
+
+On **HiGFXback**, _SDL (Simple Directmedia Layer)_ interfaces running on _KMS/DRM_ graphics backend are provided by _**libSDL2.so** library_.
+
+<p align="center"><img src="drm-sdl.png"></p>
+
+_**SDL2-test**_ and _**yagears2**_ programs are available as examples, tests or benchmarks.
+
+> /drm/share/SDL2/test/testsprite2
+
+> /drm/share/SDL2/test/testgles2
+
+> yagears2-gui -t sdl -e glesv2
+
+> /drm/share/SDL2/test/testoverlay2 -scale 8
+
+> /drm/share/SDL2/test/testvulkan
+
+> yagears2-vk-gui -t sdl
+
+![](sdl2-kms-drm.png)
 
 [Back to Top](#contents)
