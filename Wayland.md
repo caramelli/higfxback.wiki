@@ -13,6 +13,7 @@ Welcome to [**HiGFXback**](Home) with the _Wayland_ graphics backend!
   * [Cairo](#cairo)
   * [Evas](#evas)
 * [Tools](#tools)
+  * [weston-view](#weston-view)
   * [weston-image](#weston-image)
   * [NetSurf](#netsurf)
   * [mpv](#mpv)
@@ -148,6 +149,12 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 ### weston-image
 
 ![](weston-image.png)
+
+<a name="weston-view">
+
+### weston-view
+
+![](weston-view.png)
 
 <a name="netsurf">
 

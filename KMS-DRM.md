@@ -10,6 +10,9 @@ Welcome to [**HiGFXback**](Home) with the _KMS/DRM_ graphics backend!
   * [evtest, libevdev-events](#evtest-libevdev-events)
 * [Vulkan rendering](#vulkan-rendering)
 * [OpenGL rendering](#opengl-rendering)
+* [Tools](#tools)
+  * [Kmsi](#kmsi)
+  * [Kmspdf](#kmspdf)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
 
 <a name="getting-started">
@@ -120,6 +123,32 @@ _**mesa-demos**_ and _**yagears**_ programs are available as examples, tests or 
 > yagears -b egl-drm -e glesv2
 
 ![](egl-kms-drm.png)
+
+[Back to Top](#contents)
+
+<a name="tools">
+
+# Tools
+
+<a name="kmsi">
+
+### Kmsi
+
+> kmsi tux.jpg
+
+> kmsi gnu.png
+
+![](kmsi.png)
+
+<a name="kmspdf">
+
+### Kmspdf
+
+> kmspdf -r poppler vulkan11-reference-guide.pdf
+
+> kmspdf -r mupdf opengles20-reference-card.pdf
+
+![](kmspdf.png)
 
 [Back to Top](#contents)
 
