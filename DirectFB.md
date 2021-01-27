@@ -16,6 +16,7 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
   * [Cairo](#cairo)
   * [Evas](#evas)
 * [Multimedia frameworks](#multimedia-frameworks)
+  * [FFmpeg](#ffmpeg)
   * [GStreamer](#gstreamer)
   * [Xine](#xine)
   * [DirectFB-media](#directfb-media)
@@ -198,19 +199,35 @@ _**expedite**_ program is available as examples, tests or benchmarks.
 
 # Multimedia frameworks
 
+<a name="ffmpeg">
+
+### FFmpeg
+
+On **HiGFXback**, _FFmpeg_ interfaces for _DirectFB_ graphics backend are provided by _**libavformat.so, libavcodec.so, libswscale.so** libraries_ and rely on _**libavdevice.so** library_ for output.
+
+_**ffmpeg**_ program is available as example.
+
+![](ffmpeg-directfb.png)
+
+[Back to Top](#contents)
+
 <a name="gstreamer">
 
 ### GStreamer
 
 On **HiGFXback**, _GStreamer_ interfaces for _DirectFB_ graphics backend are provided by:
- * _**libgstreamer-0.10.so** library_ on _GStreamer 0.10_
- * _**libgstreamer-1.0.so** library_ on _GStreamer 1_
+  * _**libgstreamer-0.10.so** library_ on _GStreamer 0.10_
+  * _**libgstreamer-1.0.so** library_ on _GStreamer 1_
 
 and rely on _**libgstdfbvideosink.so** plugin_ for output.
 
 _**gst-launch-0.10**_ program is available as example on _GStreamer 0.10_.
 
+![](gstreamer-0.10-directfb.png)
+
 _**gst-launch-1.0**_ program is available as example on _GStreamer 1_.
+
+![](gstreamer-1.0-directfb.png)
 
 [Back to Top](#contents)
 
