@@ -21,6 +21,7 @@ Welcome to [**HiGFXback**](Home) with the _DirectFB_ graphics backend!
   * [Xine](#xine)
   * [DirectFB-media](#directfb-media)
 * [Tools](#tools)
+  * [DFBView](#dfbview)
   * [Projektor](#projektor)
   * [NetSurf, Links](#netsurf-links)
   * [DFBSee, ilixi_player, MPlayer](#dfbsee-ilixi_player-mplayer)
@@ -256,6 +257,12 @@ _**df_video_sample**_ program is available as example.
 <a name="tools">
 
 # Tools
+
+<a name="dfbview">
+
+### DFBView
+
+![](dfbview.png)
 
 <a name="projektor">
 
