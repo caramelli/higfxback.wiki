@@ -16,6 +16,7 @@ Welcome to [**HiGFXback**](Home) with the _KMS/DRM_ graphics backend!
 * [Tools](#tools)
   * [Kmsi](#kmsi)
   * [Kmspdf](#kmspdf)
+  * [mpv](#mpv)
 * [Graphics abstraction layers](#graphics-abstraction-layers)
 
 <a name="getting-started">
@@ -191,6 +192,16 @@ $ kmspdf -r mupdf opengles20-reference-card.pdf
 ```
 
 ![](kmspdf.png)
+
+<a name="mpv">
+
+### mpv
+
+```
+$ mpv -quiet -vo=drm 02_gran_dillama_1080p.mp4
+```
+
+![](mpv-kms-drm.png)
 
 [Back to Top](#contents)
 
